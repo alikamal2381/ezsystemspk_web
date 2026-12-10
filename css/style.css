@@ -70,3 +70,18 @@ footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px;margin-bo
 @media(max-width:800px){.hero .w,.vid,.feat,.two,.svc .card,footer .cols{grid-template-columns:1fr}.orb{max-width:200px;order:-1}
 .menu{display:block}nav{display:none;position:absolute;top:64px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;padding:16px 20px}nav.open{display:flex}section{padding:44px 0}}
 @media(prefers-reduced-motion:reduce){.orb img,.stage.play .txt,.stage.play .bg,.stage.play .bar{animation:none}html{scroll-behavior:auto}}
+
+@media(max-width:1000px){.menu{display:block}nav{display:none;position:absolute;top:64px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;padding:16px 20px}nav.open{display:flex}}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.chip{background:none;border:1.5px solid var(--line);color:var(--ink);border-radius:999px;padding:8px 16px;font:inherit;font-size:15px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.vcard{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;padding:0;text-align:left;font:inherit;color:inherit;cursor:pointer;display:block;width:100%}
+.vcard[hidden]{display:none}.vcard:hover{border-color:var(--ink)}
+.poster{aspect-ratio:16/9;background:var(--g);background-size:200% 200%;animation:pan 8s linear infinite;position:relative;display:grid;place-items:center;padding:18px;text-align:center;color:#fff;font:800 20px/1.15 'Bricolage Grotesque',sans-serif}
+.poster i{position:absolute;right:12px;bottom:12px;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.9);color:#14161c;display:grid;place-items:center;font-style:normal;font-size:14px;padding-left:2px}
+.vcard .meta{padding:14px 18px}.vcard .meta b{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:18px}.vcard .meta span{color:var(--mute);font-size:14px}
+.vnote{color:var(--mute);margin:28px 0 0;font-size:15px}
+#vdlg{width:min(900px,94vw)}#vbox video,#vbox iframe{width:100%;aspect-ratio:16/9;border:0;display:block;background:#000}#vbox .poster{animation:pan 8s linear infinite;font-size:clamp(22px,4vw,38px)}
+#vdlg form{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 18px}#vdlg p{margin:0}
+@media(prefers-reduced-motion:reduce){.poster{animation:none}}

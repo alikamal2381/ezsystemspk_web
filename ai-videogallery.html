@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI Video Gallery | EZ Systems</title>
+    <meta name="description" content="Sample AI videos for ads, product launches, company intros and events by EZ Systems.">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="apple-touch-icon" href="images/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="w">
+            <a class="brand" href="index.html">
+                <img src="images/logo.svg" alt="" width="38" height="38">
+                <span>EZ Systems
+                    <small>IT Solutions Provider</small>
+                </span>
+            </a>
+            <button class="menu" aria-expanded="false" aria-label="Menu">Menu</button>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="ai-video.html">AI Video</a>
+                <a href="ai-videogallery.html" aria-current="page">AI Video Gallery</a>
+                <a href="clients.html">Clients</a>
+                <a href="careers.html">Careers</a>
+                <a class="btn" href="contact.html">Contact us</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div class="page">
+            <div class="w">
+                <h1>AI Video Gallery</h1>
+                <p>Sample videos and styles made with AI for ads, launches, company intros and events. Click any card to preview.</p>
+            </div>
+        </div>
+        <section>
+            <div class="w">
+                <div class="chips" role="group" aria-label="Filter videos"><button class="chip" type="button" data-f="all" aria-pressed="true">All</button><button class="chip" type="button" data-f="launch" aria-pressed="false">Product launch</button><button class="chip" type="button" data-f="social" aria-pressed="false">Social ads</button><button class="chip" type="button" data-f="intro" aria-pressed="false">Company intro</button><button class="chip" type="button" data-f="edu" aria-pressed="false">Education and events</button></div>
+                <!-- To add a real video: upload the .mp4 next to this page (or into a videos folder) and set data-src="your-video.mp4" on its card.
+                     For YouTube, set data-embed="https://www.youtube.com/embed/VIDEO_ID". -->
+                <div class="vgrid" id="vgrid">
+                <button class="vcard" type="button" data-cat="launch" data-title="Product launch reveal" data-src="" data-embed="">
+                    <div class="poster" style="--g:linear-gradient(120deg,#0d0df5,#7b3cff,#0d0df5)"><span>Introducing your next big thing</span><i aria-hidden="true">&#9654;</i></div>
+                    <div class="meta"><b>Product launch reveal</b><span>Product launch</span></div>
+                </button>
+                <button class="vcard" type="button" data-cat="launch" data-title="Gadget teaser" data-src="" data-embed="">
+                    <div class="poster" style="--g:linear-gradient(120deg,#14161c,#0d0df5,#14161c)"><span>Coming soon</span><i aria-hidden="true">&#9654;</i></div>
+                    <div class="meta"><b>Gadget teaser</b><span>Product launch</span></div>
+                </button>
+                <button class="vcard" type="button" data-cat="social" data-title="Sale announcement (9:16)" data-src="" data-embed="">
+                    <div class="poster" style="--g:linear-gradient(120deg,#e80f0f,#ff7a18,#e80f0f)"><span>50% off this week</span><i aria-hidden="true">&#9654;</i></div>
+                    <div class="meta"><b>Sale announcement (9:16)</b><span>Social ads</span></div>
+                </button>
+                <button class="vcard" type="button" data-cat="social" data-title="Festive offer reel" data-src="" data-embed="">
+                    <div class="poster" style="--g:linear-gradient(120deg,#b3120f,#e8a30f,#b3120f)"><span>Special offer for you</span><i aria-hidden="true">&#9654;</i></div>
+                    <div class="meta"><b>Festive offer reel</b><span>Social ads</span></div>
+                </button>
+                <button class="vcard" type="button" data-cat="intro" data-title="Company intro" data-src="" data-embed="">
+                    <div class="poster" style="--g:linear-gradient(120deg,#054a12,#0b8f3a,#054a12)"><span>We build. You grow.</span><i aria-hidden="true">&#9654;</i></div>
+                    <div class="meta"><b>Company intro</b><span>Company intro</span></div>
+                </button>
+                <button class="vcard" type="button" data-cat="intro" data-title="Brand story" data-src="" data-embed="">
+                    <div class="poster" style="--g:linear-gradient(120deg,#063d2c,#1a7f9c,#063d2c)"><span>Our story in 30 seconds</span><i aria-hidden="true">&#9654;</i></div>
+                    <div class="meta"><b>Brand story</b><span>Company intro</span></div>
+                </button>
+                <button class="vcard" type="button" data-cat="edu" data-title="Admissions open" data-src="" data-embed="">
+                    <div class="poster" style="--g:linear-gradient(120deg,#14161c,#3a3f55,#14161c)"><span>Apply today</span><i aria-hidden="true">&#9654;</i></div>
+                    <div class="meta"><b>Admissions open</b><span>Education and events</span></div>
+                </button>
+                <button class="vcard" type="button" data-cat="edu" data-title="Seminar invitation" data-src="" data-embed="">
+                    <div class="poster" style="--g:linear-gradient(120deg,#3a1a6e,#7b3cff,#3a1a6e)"><span>Join us live</span><i aria-hidden="true">&#9654;</i></div>
+                    <div class="meta"><b>Seminar invitation</b><span>Education and events</span></div>
+                </button>
+                </div>
+                <p class="vnote">These cards are style samples. Videos for your own brand are made from the templates on the <a href="ai-video.html">AI Video</a> page.</p>
+            </div>
+        </section>
+        <dialog id="vdlg">
+            <div id="vbox"></div>
+            <form method="dialog"><p id="vcap"></p><button class="btn o">Close</button></form>
+        </dialog>
+        <section>
+            <div class="w">
+                <div class="band">
+                    <h2>Want a video for your brand?</h2>
+                    <a class="btn" href="contact.html">Talk to us</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="w">
+            <div class="cols">
+                <div>
+                    <b>EZ Systems</b>Software house and IT solutions provider in Karachi, serving clients since 2009.</div>
+                <div>
+                    <b>Pages</b>
+                    <a href="services.html">Services</a>
+                    <a href="ai-video.html">AI video templates</a>
+                    <a href="ai-videogallery.html">AI Video Gallery</a>
+                    <a href="portfolio.html">Portfolio</a>
+                    <a href="clients.html">Clients</a>
+                    <a href="careers.html">Careers</a>
+                </div>
+                <div>
+                    <b>Contact</b>
+                    <a href="mailto:info@ezsystemspk.com">info@ezsystemspk.com</a>
+                    <a href="mailto:alikamal2381@gmail.com">alikamal2381@gmail.com</a>
+                    <a href="tel:+923002465967">+92 300 2465967</a>
+                </div>
+            </div>
+            © 2026 EZ Systems. All rights reserved.</div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
